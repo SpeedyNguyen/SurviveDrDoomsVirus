@@ -2,7 +2,8 @@
 
 A fan-made Windows XP-style desktop simulator and parody game inspired by *Avengers: Doomsday*. Explore a retro desktop environment, inspect files, and survive a chaotic simulated malware outbreak before your system crashes into a Blue Screen of Death (BSOD)[cite: 1, 4, 5, 7].
 
-![Title Screen](Screenshot%202026-12-14%20145700.png)
+![Title Screen](<img width="1920" height="1080" alt="Screenshot 2026-12-14 145700" src="https://github.com/user-attachments/assets/7f179c6a-51c7-41fe-ae00-bc688b65092d" />
+)
 
 ## 🎮 Gameplay Overview
 
@@ -13,8 +14,10 @@ However, once **`DoomsVirus.exe`** is launched (or after 40 seconds have elapsed
 - **Trap Buttons:** Clicking **"Fix"** or the **`X`** button on error pop-ups only spawns more errors[cite: 2, 4].
 - **Race Against Time:** An infection meter tracks the system's corruption in the system tray[cite: 2, 4, 7]. If it hits **100%**, you lose and trigger a BSOD[cite: 1, 4].
 
-![Desktop Gameplay](Screenshot%202026-12-14%20145924.jpg)
-![Virus Outbreak](Screenshot%202026-12-14%20150020.jpg)
+![Desktop Gameplay](<img width="1920" height="1080" alt="Screenshot 2026-12-14 145924" src="https://github.com/user-attachments/assets/d6617db1-6d70-496d-b892-bb422d64e6ac" />
+)
+![Virus Outbreak](<img width="1891" height="897" alt="Screenshot 2026-12-14 150020" src="https://github.com/user-attachments/assets/78abe070-6c3f-4503-8283-0e63c183c318" />
+)
 
 ## 🛡️ How to Win
 
@@ -23,7 +26,8 @@ However, once **`DoomsVirus.exe`** is launched (or after 40 seconds have elapsed
 3. **Slow the Spread:** Enable **Real-time protection** to reduce the rate at which the virus multiplies[cite: 4].
 4. **Eliminate the Threat:** Click **Scan now**, then **Quarantine threats** before the infection reaches 100% to clean the system and reach the login screen[cite: 1, 4].
 
-![How to Play](Screenshot%202026-12-14%20145722.png)
+<img width="581" height="341" alt="Screenshot 2026-12-14 162829" src="https://github.com/user-attachments/assets/4c1194b5-94a0-4886-b428-c63f8608af1b" />
+
 
 ## ⚙️ Features & Accessibility
 
@@ -39,4 +43,4 @@ The **Options** menu allows players to customize their experience and manage int
 ![Credits](Screenshot%202026-12-14%20145744.png)
 
 - **Content Warning:** Recommended for ages 13+ due to loud noises, screaming, and flashing imagery[cite: 1, 2].
-- **Parody Notice:** *Doctor Doom's Virus* is a non-commercial, fan-made parody project and is **not affiliated with Marvel**[cite: 1, 5]. All characters, images, and video clips belong to their respective owners[cite: 5].
+- **Parody Notice:** *Doctor Doom's Virus* is a non-commercial, fan-made parody project and is **not affiliated with Marvel**[cite: 1, 5]. All characters, images, and video clips belong to their respective owners[cite: 5]. Built entirely with **Claude**
